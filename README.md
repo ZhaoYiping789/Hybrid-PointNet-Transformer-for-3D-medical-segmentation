@@ -549,11 +549,6 @@ If you use this code in your research, please cite:
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## Authors
-
-**Zhao, Yiping** and **Liu, Yuqi**
-Hong Kong University of Science and Technology
-
 ## Contact
 
 For questions or collaborations, please open an issue on GitHub.
