@@ -1,6 +1,6 @@
 # Hybrid PointNet Transformer for 3D Medical Image Segmentation
 
-**Zhao, Yiping
+**Zhao, Yiping**
 
 [![Python](https://img.shields.io/badge/Python-3.7+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-1.9+-red.svg)](https://pytorch.org/)
