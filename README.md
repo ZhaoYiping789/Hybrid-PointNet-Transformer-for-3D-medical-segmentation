@@ -1,7 +1,6 @@
 # Hybrid PointNet Transformer for 3D Medical Image Segmentation
 
-**Zhao, Yiping and Liu, Yuqi**
-*Hong Kong University of Science and Technology*
+**Zhao, Yiping
 
 [![Python](https://img.shields.io/badge/Python-3.7+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-1.9+-red.svg)](https://pytorch.org/)
